@@ -1,0 +1,21 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.launch
+
+# NuGet
+*.nupkg
+
+# Local libs folder (if used)
+libs/
+
+# OS generated files
+thumbs.db
+.DS_Store
